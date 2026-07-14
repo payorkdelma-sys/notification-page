@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    width: 100%;
+}
+.container{
+    width:700px;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    gap:10px ;
+    border: 1px solid;
+    width: 100%;
+}
+.header span{
+    background:#0a327b;
+    color:white;
+    padding:4px 10px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.read{
+    color:gray;
+    cursor:pointer;
+}
+.notification{
+    display:flex;
+    justify-content: center;
+    gap:15px;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.notification-body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.notification img{
+    width:45px;
+    height:45px;
+}
+
+.content{
+    flex:1;
+}
+
+.content p{
+    color:#555;
+    line-height:1.5;
+}
+
+.content strong{
+    color:#222;
+}
+
+small{
+    color:gray;
+}
+
+.dot{
+    display:inline-block;
+    width:8px;
+    height:8px;
+    background:red;
+    border-radius:50%;
+    margin-left:5px;
+}
+
+.message{
+    border:1px solid #ddd;
+    padding:15px;
+    margin-top:15px;
+    border-radius:8px;
+    color:#666;
+}
+
+.picture{
+    width:45px;
+    height:45px;
+    border-radius:6px;
+}
